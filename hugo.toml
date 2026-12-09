@@ -1,4 +1,0 @@
-baseURL = 'https://onnapodcast.com/'
-locale = 'en-us'
-title = 'Oh No Not Again!'
-theme = 'hugo-theme-hello-friend-ng'
